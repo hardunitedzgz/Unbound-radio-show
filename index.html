@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09070d">
+  <meta name="description" content="Unbound Radio Show — Newstyle, Remember, Hardbounce y electrónica underground 24/7.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>Unbound Radio Show</title>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Unbound Radio Show"><span class="brand-mark">U</span><span>UNBOUND <small>RADIO SHOW</small></span></a>
+    <span class="live-state"><i></i> RADIO ONLINE</span>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">THE UNDERGROUND SOUND</p>
+      <h1>UNBOUND<br><span>RADIO SHOW</span></h1>
+      <p class="intro">Newstyle · Remember · Hardbounce · Electronic</p>
+      <div class="player-panel">
+        <div class="disc"><div class="disc-center">U</div></div>
+        <div class="track-info"><span class="overline">ESTÁS ESCUCHANDO</span><strong>UNBOUND RADIO SHOW</strong><span id="status">Preparando emisión…</span></div>
+        <button id="play" class="play-button" aria-label="Reproducir radio" disabled>▶</button>
+        <audio id="audio" preload="none"></audio>
+      </div>
+      <p class="stream-note" id="stream-note">La emisión estará disponible próximamente.</p>
+    </section>
+    <section class="info-grid">
+      <article class="info-card"><span class="card-kicker">01 / NON STOP</span><h2>24/7 MUSIC</h2><p>Sesiones y selección musical continua para mantener viva la frecuencia.</p></article>
+      <article class="info-card"><span class="card-kicker">02 / LIVE</span><h2>DJ SESSIONS</h2><p>Sets de Kronox y DJs invitados. Directos especiales y sesiones exclusivas.</p></article>
+      <article class="info-card"><span class="card-kicker">03 / SOUND</span><h2>UNDERGROUND</h2><p>Newstyle, Remember, Hardbounce y sonidos electrónicos sin etiquetas.</p></article>
+    </section>
+  </main>
+  <footer><span>UNBOUND RADIO SHOW</span><span>POWERED BY UNBOUND EVENTS</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
